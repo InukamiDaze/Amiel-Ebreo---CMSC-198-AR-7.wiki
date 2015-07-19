@@ -19,5 +19,6 @@ To conclude, though WordPress is meant to be a convenient website publishing too
 
 **References**         
 CMSC 100: Web Programming lessons by Ma'am Sandoval
-[http://w3techs.com/technologies/overview/content_management/all/](http://w3techs.com/technologies/overview/content_management/all/)
-[http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/](http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/)
+[http://w3techs.com/technologies/overview/content_management/all/](http://w3techs.com/technologies/overview/content_management/all/)        
+[http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/](http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/)            
+[http://www.essayforum.com/grammar-13/write-case-study-366/](http://www.essayforum.com/grammar-13/write-case-study-366/)
