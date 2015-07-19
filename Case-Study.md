@@ -17,7 +17,7 @@ Having an extra pair of eyes working for the Web Team, first and foremost, helpe
 
 To conclude, though WordPress is meant to be a convenient website publishing tool it is not simply a drag-and-drop builder. If the aim is to make a quick and bland website then go no deeper than that, but if the aim is to be heard and make a statement then being unique is still important, and knowledge of programming is essential. However knowing ‘what’ is not enough, the developer should also know ‘how’ and ‘why’. WordPress is indeed efficient in web design, development and information sharing. However, drawing analogy from what I learned with AJAX, the full potential of WordPress is realized when knowledge, techniques and skills are applied through it, not when WordPress alone is applied.
 
-**References**
+**References**         
 CMSC 100: Web Programming lessons by Ma'am Sandoval
 [http://w3techs.com/technologies/overview/content_management/all/](http://w3techs.com/technologies/overview/content_management/all/)
 [http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/](http://www.forbes.com/sites/jjcolao/2012/09/05/the-internets-mother-tongue/)
