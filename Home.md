@@ -1,4 +1,4 @@
-Welcome to the Amiel-Ebreo---CMSC-198-AR-7 wiki!      
+Welcome to my CMSC 198 Wiki.      
 Links:       
 [About](https://github.com/InukamiDaze/Amiel-Ebreo---CMSC-198-AR-7/wiki/About-You)       
 [Case Study](https://github.com/InukamiDaze/Amiel-Ebreo---CMSC-198-AR-7/wiki/Case-Study)         
