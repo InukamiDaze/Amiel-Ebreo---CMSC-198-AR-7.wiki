@@ -41,5 +41,10 @@ Hours completed this week: 33.42
 Accumulated hours completed: 188.45
 
 **Week 6 (July 20 – July 24)**
+I continued the work I left from last week regarding the Award Winning Books page of the National Book Development Board. I made one post for each entry repeating the same lines of code to display each award winning entry visually the same but with their own specific content. I used WordPress' page builder to accomplish this task which took me until Thursday to finish. On Friday I searched for a WordPress plugin that would mimic the search filter feature of the old NBDB website. The closest plugin that I could find was the Search & Filter plugin but in order for it to work properly the posts must be wholly present on a page and not as separate posts. In the afternoon of Friday my supervisor game me the task of working on a custom page template he made that would work specifically for the theme. Through this custom page template each post will appear in the same format as displayed in the old NBDB website. The custom page template is a new PHP file initially the same as the single-post and many-post view of the theme we were using. The PHP files will echo data to the page depending on the view (whether single post or many posts). It is important to note the slug used to refer to the specific fields such as book title and author. If the slug is incorrect the data for that specific entry won't appear in the front-end view of the page. The custom fields were defined using the Types plugin. I worked together with sir Christian to finish this task later in the afternoon.
+
+Three of our fellow interns spent their last day of their internship today. As a treat for the company all of us interns chipped in for the afternoon snack time. This day is also my second to the last day before completing my internship in Solutions Resource.               
+Hours completed this week: 43.56            
+Accumulated hours completed: 232.01
 
 **Week 7 (July 27 - )**
