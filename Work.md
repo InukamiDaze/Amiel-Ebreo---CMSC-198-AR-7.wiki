@@ -47,4 +47,9 @@ Three of our fellow interns spent their last day of their internship today. As a
 Hours completed this week: 43.56            
 Accumulated hours completed: 232.01
 
-**Week 7 (July 27 - )**
+**Week 7 (July 27)**        
+Together with sir Christian and sir Ariel we continued the task I left off last week which was to transfer the contents award winning books of NBDB to the new website we were building. This time we used the custom page template we made last Friday. Since it was my last day I wasn't able to complete the whole task covering only letters Z to the first page of letter S of the 600+ award winning books listed.      
+I was given a certificate of completion before I properly ended my internship at Solutions Resource completing a total of 240 hours.      
+Hours completed on Monday: 8.00       
+Accumulated hours completed: 240.01
+
